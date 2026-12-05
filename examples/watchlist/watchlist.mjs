@@ -1,5 +1,5 @@
 // Watch ten UK companies and get a signed webhook for every event on them (Node 18+, no dependencies).
-// Needs an account key with the `watch` scope (Free plan: 25 watched companies). Free preview keys are read-only.
+// Needs an account key with the `watch` scope (Free plan: 25 watched companies). Keys from the old preview route are read-only.
 //
 //   SISOCO_API_KEY=sisk_live_... WEBHOOK_URL=https://your.host/sisoco node watchlist.mjs
 //

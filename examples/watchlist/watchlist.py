@@ -1,6 +1,6 @@
 """Watch ten UK companies and get a signed webhook for every event on them (Python 3.9+, standard library only).
 
-Needs an account key with the `watch` scope (Free plan: 25 watched companies). Free preview keys are read-only.
+Needs an account key with the `watch` scope (Free plan: 25 watched companies). Keys from the old preview route are read-only.
 
     SISOCO_API_KEY=sisk_live_... WEBHOOK_URL=https://your.host/sisoco python3 watchlist.py
 

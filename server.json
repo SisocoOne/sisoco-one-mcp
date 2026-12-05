@@ -25,7 +25,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional. Without it: keyless trial, 3 lookups a day. Free key, no sign-up: POST https://api.sisoco.co.uk/v1/preview/keys.",
+          "description": "Optional. Without it: keyless trial, 3 lookups a day. Free account key: https://api.sisoco.co.uk/app.",
           "isRequired": false,
           "isSecret": true,
           "value": "Bearer {api_key}",

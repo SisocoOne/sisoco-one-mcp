@@ -29,15 +29,9 @@ curl "https://api.sisoco.co.uk/v1/check?company=03959649&country=GB"
 claude mcp add --transport http sisoco-one https://api.sisoco.co.uk/mcp
 ```
 
-**Free key** (no sign-up, no email; 100 lookups a month, read-only, valid 30 days, shown once):
+**Free key**: create a free account at https://api.sisoco.co.uk/app (work email, no card) and make a key on the account page.
 
-```sh
-curl -X POST https://api.sisoco.co.uk/v1/preview/keys \
-  -H "content-type: application/json" \
-  -d '{"source":"direct"}'
-```
-
-Then send it as a bearer token:
+Send it as a bearer token:
 
 ```sh
 claude mcp add --transport http sisoco-one https://api.sisoco.co.uk/mcp \
@@ -92,7 +86,7 @@ Free official sources licensed for commercial reuse, including Companies House, 
 
 ## Pricing
 
-Checks: free without a key (3 lookups a day) or with a free key (100 a month), then 2p a lookup. Monitoring: a free account watches 25 companies; paid plans are sized by companies watched, from £29 a month for 500. Details on the [website](https://api.sisoco.co.uk/#pricing).
+Checks: free without a key (3 lookups a day) or with a free account key (100 a month), then 2p a lookup. Monitoring: a free account watches 25 companies; paid plans are sized by companies watched, from £29 a month for 500. Details on the [website](https://api.sisoco.co.uk/#pricing).
 
 ## Terms and privacy
 

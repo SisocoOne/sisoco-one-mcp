@@ -4,7 +4,7 @@ Small, dependency-free samples for the three things most integrations do. Node 1
 
 | Folder | What it does | Key needed |
 |---|---|---|
-| [`check/`](check) | Check a company: identity, status, signals and recent events, each with its official source | None (25 lookups a day per IP); a key uses its quota |
+| [`check/`](check) | Check a company: identity, status, signals and recent events, each with its official source | None (3 lookups a day per IP); a key uses its quota |
 | [`watchlist/`](watchlist) | Watch ten UK companies, register a webhook, send a signed test event, read the event feed | Account key with `watch` scope — free at [/app](https://api.sisoco.co.uk/app) (Free plan: 25 watched companies) |
 | [`webhook-receiver/`](webhook-receiver) | Receive events: verify `Sisoco-Signature`, answer 2xx fast, dedupe on `event_id` | The webhook's `whsec_…` secret |
 

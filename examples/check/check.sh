@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# Check a company. No key needed (25 lookups a day per IP); set SISOCO_API_KEY to use your key's quota.
+# Check a company. No key needed (3 lookups a day per IP); set SISOCO_API_KEY to use your key's quota.
 # Usage: ./check.sh [company] [country]   e.g. ./check.sh 03959649 GB   or   ./check.sh 552032534 FR
 COMPANY="${1:-03959649}"
 COUNTRY="${2:-GB}"

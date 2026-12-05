@@ -1,4 +1,4 @@
-// Check a company (Node 18+, no dependencies). No key needed for 25 lookups a day per IP.
+// Check a company (Node 18+, no dependencies). No key needed for 3 lookups a day per IP.
 // Usage: node check.mjs [company] [country]     e.g. node check.mjs 03959649 GB
 const [company = '03959649', country = 'GB'] = process.argv.slice(2);
 const base = process.env.SISOCO_BASE_URL ?? 'https://api.sisoco.co.uk';

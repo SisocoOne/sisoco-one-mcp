@@ -1,4 +1,4 @@
-"""Check a company (Python 3.9+, standard library only). No key needed for 25 lookups a day per IP.
+"""Check a company (Python 3.9+, standard library only). No key needed for 3 lookups a day per IP.
 
 Usage: python3 check.py [company] [country]     e.g. python3 check.py 03959649 GB
 """

@@ -15,7 +15,7 @@ This repository holds the connection guide, the registry entry ([`server.json`](
 
 ## Try it without a key
 
-Every client IP gets 25 free lookups a day with no key, over REST and MCP:
+Every client IP gets 3 free lookups a day with no key, over REST and MCP:
 
 ```sh
 curl "https://api.sisoco.co.uk/v1/check?company=03959649&country=GB"
@@ -92,7 +92,7 @@ Free official sources licensed for commercial reuse, including Companies House, 
 
 ## Pricing
 
-Checks: free without a key (25 lookups a day) or with a free key (100 a month), then 2p a lookup. Monitoring: a free account watches 25 companies; paid plans are sized by companies watched, from £29 a month for 500. Details on the [website](https://api.sisoco.co.uk/#pricing).
+Checks: free without a key (3 lookups a day) or with a free key (100 a month), then 2p a lookup. Monitoring: a free account watches 25 companies; paid plans are sized by companies watched, from £29 a month for 500. Details on the [website](https://api.sisoco.co.uk/#pricing).
 
 ## Terms and privacy
 

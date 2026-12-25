@@ -23,13 +23,15 @@ curl "https://api.sisoco.co.uk/v1/check?company=03959649&country=GB"
 
 ## Connect
 
+**ChatGPT and Claude**, no key: find Sisoco One in the ChatGPT plugins or the Claude connector directory, connect it, sign in with your email and press Allow.
+
 **Claude Code**, no key:
 
 ```sh
 claude mcp add --transport http sisoco-one https://api.sisoco.co.uk/mcp
 ```
 
-**Free key**: create a free account at https://api.sisoco.co.uk/app (work email, no card) and make a key on the account page.
+**Free key**: create a free account at https://api.sisoco.co.uk/app (no card) and make a key on the account page.
 
 Send it as a bearer token:
 
@@ -74,11 +76,20 @@ These are read-only. Each costs one lookup, the same as its REST equivalent.
 | `sisoco_watch` / `sisoco_unwatch` | Watch or stop watching one company. |
 | `sisoco_list_watched` | What is watched, and how much of the plan is used. |
 
-Monitoring tools cost no lookups. They need an account API key: a free account watches 25 companies (work email, no card) at https://api.sisoco.co.uk/app. The same changes can be delivered as signed webhooks.
+Monitoring tools cost no lookups. They need an account API key: a free account watches 25 companies (no card) at https://api.sisoco.co.uk/app. The same changes can be delivered as signed webhooks.
+
+### Debt opportunities (Sisoco One Origination)
+
+Which companies and funds in the UK, US and Europe may need debt next, and why. These tools appear only for accounts with Sisoco One Origination, and use no lookups. [Guide](https://api.sisoco.co.uk/docs/debt-opportunities).
+
+| Tool | What it does |
+|---|---|
+| `sisoco_origination_list_debt_opportunities` | Lists debt opportunities, newest first, by financing type, sector, country, source, date or filed amount. |
+| `sisoco_origination_get_debt_opportunity` | Opens one: why it could be a deal, figures as filed and official sources. |
 
 ## What it returns
 
-Facts from the record, never a verdict: no risk scores or "safe / risky" labels. When something is missing, the answer says so and why. Sanctions results are possible matches with a score, for a person to review.
+Company checks return facts from the record, never a verdict: no risk scores or "safe / risky" labels. When something is missing, the answer says so and why. Sanctions results are possible matches with a score, for a person to review.
 
 ## Sources
 
@@ -86,7 +97,7 @@ Free official sources licensed for commercial reuse, including Companies House, 
 
 ## Pricing
 
-Checks: free without a key (3 lookups a day) or with a free account key (100 a month), then 2p a lookup. Monitoring: a free account watches 25 companies; paid plans are sized by companies watched, from £29 a month for 500. Details on the [website](https://api.sisoco.co.uk/#pricing).
+Checks: free without a key (3 lookups a day) or with a free account key (100 a month), one lookup per check. Monitoring: a free account watches 25 companies. Debt opportunities come with Sisoco One Origination. Current plans: [api.sisoco.co.uk/plans](https://api.sisoco.co.uk/plans).
 
 ## Terms and privacy
 

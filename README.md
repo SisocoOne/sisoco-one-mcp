@@ -2,7 +2,7 @@
 
 [![mcptry status](https://mcptry.com/badge/uk.co.sisoco/uk-companies-house-ownership.svg)](https://mcptry.com/servers/uk.co.sisoco/uk-companies-house-ownership)
 
-**See which companies and funds may need debt next, and check any UK or EU company, with your AI agent.**
+**See which companies and funds may need debt next, and check a UK or French company, with your AI agent.**
 
 Sisoco One shows debt opportunities in the UK, US and Europe, with why each could be a deal. It is a remote MCP server and REST API. It also checks and monitors UK and EU companies: identity, status, who owns and controls the company, corporate insolvency notices, LEIs and sanctions possible matches. Your agent can watch hundreds of companies (suppliers, customers, borrowers, holdings) and report what changed. Every fact carries its source.
 
@@ -23,7 +23,7 @@ curl "https://api.sisoco.co.uk/v1/check?company=03959649&country=GB"
 
 ## Connect
 
-**ChatGPT and Claude**, no key: find Sisoco One in the ChatGPT plugins or the Claude connector directory, connect it, sign in with your email and press Allow.
+**ChatGPT and Claude**, no key: find Sisoco One in ChatGPT's plugins or Claude's connector directory. Connect it, sign in with your email and press Allow.
 
 **Claude Code**, no key:
 

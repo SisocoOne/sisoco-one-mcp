@@ -3,7 +3,7 @@
   "name": "uk.co.sisoco/uk-companies-house-ownership",
   "title": "Sisoco One",
   "description": "No sign-up. Check + monitor UK companies, PSC owners, KYB: Companies House, Sirene, LEI, insolvency.",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "websiteUrl": "https://api.sisoco.co.uk/",
   "icons": [
     {

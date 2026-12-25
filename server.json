@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "uk.co.sisoco/uk-companies-house-ownership",
   "title": "Sisoco One",
-  "description": "No sign-up. Check + monitor UK companies, PSC owners, KYB: Companies House, Sirene, LEI, insolvency.",
-  "version": "0.1.4",
+  "description": "Debt opportunities (plan needed), company checks: UK owners, officers, insolvency, LEI, sanctions.",
+  "version": "0.1.6",
   "websiteUrl": "https://api.sisoco.co.uk/",
   "icons": [
     {

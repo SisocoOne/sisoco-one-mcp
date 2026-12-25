@@ -27,7 +27,7 @@ curl "https://api.sisoco.co.uk/v1/check?company=03959649&country=GB"
 
 ## Connect
 
-**Claude and ChatGPT**, no key: find Sisoco One in Claude's connector directory or ChatGPT's plugins, connect it and sign in with your email. ChatGPT has the company checks only for now.
+**Claude and ChatGPT**, no key: find Sisoco One in Claude's connector directory or ChatGPT's plugins. Connect it and sign in with your email. ChatGPT has company checks and monitoring for now.
 
 **Claude Code**, no key:
 
@@ -82,7 +82,7 @@ These tools show only for accounts with Origination. Each call costs one lookup.
 
 These are read-only. Each costs one lookup, the same as its REST equivalent.
 
-### Monitoring (account API key)
+### Monitoring (account needed)
 
 | Tool | What it does |
 |---|---|
@@ -91,7 +91,7 @@ These are read-only. Each costs one lookup, the same as its REST equivalent.
 | `sisoco_watch` / `sisoco_unwatch` | Watch or stop watching one company. |
 | `sisoco_list_watched` | What is watched, and how much of the plan is used. |
 
-Monitoring tools cost no lookups. They need an account API key from https://api.sisoco.co.uk/app. The same changes can be delivered as signed webhooks.
+Monitoring tools cost no lookups. They need an account: sign in from Claude or ChatGPT, or use an API key from https://api.sisoco.co.uk/app. The same changes can be delivered as signed webhooks.
 
 ## What it returns
 

@@ -2,9 +2,9 @@
 
 [![mcptry status](https://mcptry.com/badge/uk.co.sisoco/uk-companies-house-ownership.svg)](https://mcptry.com/servers/uk.co.sisoco/uk-companies-house-ownership)
 
-**Check and monitor UK and EU companies with your AI agent, from the official registers.**
+**See which companies and funds may need debt next, and check any UK or EU company, with your AI agent.**
 
-Sisoco One is a remote MCP server and REST API for checking and monitoring UK and EU companies: identity, status, who owns and controls the company, corporate insolvency notices, LEIs and sanctions possible matches. Your agent can watch hundreds of companies (suppliers, customers, borrowers, holdings) and report what changed. Every fact carries its source.
+Sisoco One shows debt opportunities in the UK, US and Europe, with why each could be a deal. It is a remote MCP server and REST API. It also checks and monitors UK and EU companies: identity, status, who owns and controls the company, corporate insolvency notices, LEIs and sanctions possible matches. Your agent can watch hundreds of companies (suppliers, customers, borrowers, holdings) and report what changed. Every fact carries its source.
 
 - Website: https://api.sisoco.co.uk/
 - MCP endpoint (streamable HTTP): `https://api.sisoco.co.uk/mcp`
@@ -55,6 +55,17 @@ claude mcp add --transport http sisoco-one https://api.sisoco.co.uk/mcp \
 
 ## Tools
 
+### Debt opportunities (Sisoco One Origination)
+
+Which companies and funds in the UK, US and Europe may need debt next, and why. These tools appear only for accounts with Sisoco One Origination, and use no lookups. [Guide](https://api.sisoco.co.uk/docs/debt-opportunities).
+
+| Tool | What it does |
+|---|---|
+| `sisoco_origination_list_debt_opportunities` | Lists debt opportunities, newest first, by financing type, sector, country, source, date or filed amount. |
+| `sisoco_origination_get_debt_opportunity` | Opens one: why it could be a deal, figures as filed and official sources. |
+
+### Company checks
+
 | Tool | What it does |
 |---|---|
 | `sisoco_check_company` | Identity, signals and recent events for a UK company number, French SIREN, LEI or name. Start here. |
@@ -78,15 +89,6 @@ These are read-only. Each costs one lookup, the same as its REST equivalent.
 
 Monitoring tools cost no lookups. They need an account API key: a free account watches 25 companies (no card) at https://api.sisoco.co.uk/app. The same changes can be delivered as signed webhooks.
 
-### Debt opportunities (Sisoco One Origination)
-
-Which companies and funds in the UK, US and Europe may need debt next, and why. These tools appear only for accounts with Sisoco One Origination, and use no lookups. [Guide](https://api.sisoco.co.uk/docs/debt-opportunities).
-
-| Tool | What it does |
-|---|---|
-| `sisoco_origination_list_debt_opportunities` | Lists debt opportunities, newest first, by financing type, sector, country, source, date or filed amount. |
-| `sisoco_origination_get_debt_opportunity` | Opens one: why it could be a deal, figures as filed and official sources. |
-
 ## What it returns
 
 Company checks return facts from the record, never a verdict: no risk scores or "safe / risky" labels. When something is missing, the answer says so and why. Sanctions results are possible matches with a score, for a person to review.
@@ -97,7 +99,7 @@ Free official sources licensed for commercial reuse, including Companies House, 
 
 ## Pricing
 
-Checks: free without a key (3 lookups a day) or with a free account key (100 a month), one lookup per check. Monitoring: a free account watches 25 companies. Debt opportunities come with Sisoco One Origination. Current plans: [api.sisoco.co.uk/plans](https://api.sisoco.co.uk/plans).
+Checks: free without a key (3 lookups a day) or with a free account key (100 a month). One check costs one lookup. Monitoring: a free account watches 25 companies. Debt opportunities come with Sisoco One Origination. Current plans: [api.sisoco.co.uk/plans](https://api.sisoco.co.uk/plans).
 
 ## Terms and privacy
 
